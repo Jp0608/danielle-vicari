@@ -1,0 +1,137 @@
+/* Tokens do site da Danielle Vicari (montado sobre o Tona). As cores são papéis (fundo, painel, tinta, pele, bloco...), nunca o nome da cor: ?tema= troca a
+   paleta inteira. A letra do logotipo também é um papel (--marca), com as métricas dela logo abaixo.
+   Duas unidades de desenho:
+   --u   a escala de cena (hero e fecho): 1 px de um quadro de 1440 × 900, acompanha a tela nos dois eixos;
+   --su  a escala de site (seções comuns): 1 px de verdade a partir de 1280 de largura, só encolhe abaixo disso. */
+
+:root {
+  /* paleta "musa" (padrão): areia clara, tinta verde-oliva quase preta, o verde profundo do hero e do fecho, e o
+     dourado da luz que bate na Musa. Saiu da identidade que a Danielle já usa no Instagram (verde-oliva, areia,
+     folhas finas). */
+  --fundo: #f7f3ea;
+  --painel: #262f1c; /* o painel do hero, nas bordas: o verde-oliva profundo */
+  --painel-luz: #4a5530; /* e no meio, onde a luz dourada bate */
+  --superficie: #efe9dc; /* cartões de texto, listas */
+  --tinta: #1d2416;
+  --tinta-rgb: 29 36 22;
+  --claro: #ffffff; /* letra sobre foto e sobre bloco */
+  --claro-rgb: 255 255 255;
+  --creme: #f4ead3; /* a letra sobre o verde do hero e do fecho */
+  --creme-rgb: 244 234 211;
+  --ouro: #c9a25a; /* a luz da Musa, os fios e as folhas */
+  --ouro-rgb: 201 162 90;
+  --ouro-claro: #e6c98a;
+  --pele-1: #e9e2cf;
+  --pele-2: #cfc6a6;
+  --pele-3: #8f9466;
+  --pele-3-rgb: 143 148 102;
+  --pele-4: #5d6a3a;
+  --pele-5: #2b3420;
+  --bloco: #3a4627; /* o bloco do fecho e os cartões de cor */
+  --bloco-rgb: 58 70 39;
+  --cta: #2b3420;
+  --sobre-cta: #f7f3ea;
+  /* o vidro fosco (a névoa parada no pé das fotos): leitoso e neutro, nunca tingido nem escuro. --vidro é a cor
+     do leite, --veu o quanto ele cobre onde mora a letra, --grao a força da geada (o leite granulado) e
+     --grao-bloco a da geada nos blocos de cor chapada. A letra que mora no vidro é a tinta. */
+  --vidro: #ffffff;
+  --veu: 0.46;
+  --grao: 0.42;
+  --grao-bloco: 0.07;
+  --grao-tam: 96px; /* o ladrilho tem 192 pontos: dois por pixel de CSS */
+
+  --u: min(calc(100vw / 1440), calc(100svh / 900), 1.5px);
+  --su: min(1px, calc(100vw / 1280));
+  --ms: max(24px, calc(40 * var(--su))); /* margem lateral das seções */
+  --largura: 1200px; /* largura do conteúdo */
+  --raio: calc(28 * var(--su)); /* cantos dos cartões e das fotos */
+  --vao: calc(16 * var(--su)); /* vão entre cartões */
+  --secao: calc(140 * var(--su)); /* folga entre seções */
+
+  /* a letra da marca: Fraunces itálica, no tamanho óptico de cartaz (alto contraste, elegante), com peso para ler
+     em branco sobre foto */
+  --marca: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --marca-peso: 480;
+  --marca-estilo: italic;
+  --marca-ajuste: 1;
+  /* métricas da letra da marca, em em (medidas na Fraunces itálica, opsz 144, peso 480):
+     -desce  quanto a caixa da linha (entrelinha 1) passa abaixo da linha de base;
+     -esp    espaço entre letras que iguala a tinta de "Dan" (1,634 em) e de "ielle" (1,511 em): (1,511 − 1,634) ÷ 6
+             vãos (soma na primeira, tira da segunda: aqui o sinal é negativo, "Dan" aperta e "ielle" abre);
+     -fim-a  sobra de caixa à direita do "n"; -ini-b  quanto a tinta do "i" começa antes da caixa (negativo: depois). */
+  --marca-desce: 0.139;
+  --marca-esp: -0.0205;
+  --marca-fim-a: 0.026;
+  --marca-ini-b: -0.016;
+  --sans: 'DM Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+
+  /* curvas e tempos da casa (os mesmos do motion, em CSS) */
+  --out: cubic-bezier(0.22, 1, 0.36, 1);
+  --io: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-s: 0.32s;
+  --dur-m: 0.7s;
+  --dur-l: 1.2s;
+}
+
+html[data-tema='rosa'] {
+  --fundo: #fcf9f8;
+  --painel: #f3e7e4;
+  --painel-luz: #fefcfb;
+  --superficie: #f6edea;
+  --tinta: #2a1719;
+  --tinta-rgb: 42 23 25;
+  --pele-1: #f1d9d5;
+  --pele-2: #e0b0aa;
+  --pele-3: #c4847f;
+  --pele-3-rgb: 196 132 127;
+  --pele-4: #9b5b5a;
+  --pele-5: #452224;
+  --bloco: #a86463;
+  --bloco-rgb: 168 100 99;
+  --cta: #2a1719;
+}
+html[data-tema='oliva'] {
+  --fundo: #fafaf6;
+  --painel: #e9ebe1;
+  --painel-luz: #fcfcf9;
+  --superficie: #eff0e8;
+  --tinta: #1b1f17;
+  --tinta-rgb: 27 31 23;
+  --pele-1: #dde2d0;
+  --pele-2: #b9c2a2;
+  --pele-3: #8b9870;
+  --pele-3-rgb: 139 152 112;
+  --pele-4: #5f6c48;
+  --pele-5: #262d1c;
+  --bloco: #66734c;
+  --bloco-rgb: 102 115 76;
+  --cta: #1b1f17;
+}
+html[data-tema='noite'] {
+  --fundo: #fafaf9;
+  --painel: #ecebe8;
+  --painel-luz: #fdfdfc;
+  --superficie: #f1f0ed;
+  --tinta: #161514;
+  --tinta-rgb: 22 21 20;
+  --pele-1: #e3e0db;
+  --pele-2: #bdb7ae;
+  --pele-3: #8b847a;
+  --pele-3-rgb: 139 132 122;
+  --pele-4: #4d4842;
+  --pele-5: #1b1917;
+  --bloco: #23211f;
+  --bloco-rgb: 35 33 31;
+  --cta: #161514;
+}
+
+@media (max-width: 899px) {
+  :root {
+    --u: calc(100vw / 390);
+    --su: min(1px, calc(100vw / 390));
+    --ms: 20px;
+    --raio: 22px;
+    --vao: 12px;
+    --secao: 88px;
+  }
+}

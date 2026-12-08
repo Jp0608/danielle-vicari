@@ -1,0 +1,26 @@
+/* Sobre: a fotografia real da Danielle, logo abaixo da Musa. O retrato de borda a borda, com o nome no vidro do
+   pé, e ao lado a apresentação dela, as quatro áreas e o botão. */
+.sobre__miolo {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: calc(88 * var(--su));
+  align-items: center;
+}
+.sobre__foto { aspect-ratio: 4 / 5.2; --pe: 46; --nevoa-borda: 110px; }
+.sobre__foto > img:first-of-type { transition: transform 1.6s var(--out); }
+:where(html:not(.is-scrolling):not(.toque)) .sobre__foto:hover > img:first-of-type { transform: scale(1.03); }
+.sobre__texto { display: grid; gap: calc(22 * var(--su)); justify-items: start; }
+.sobre__olho { font-family: var(--marca); font-style: italic; font-size: calc(30 * var(--su)); color: var(--pele-4); margin-bottom: calc(-14 * var(--su)); }
+.sobre__texto .titulo { font-size: calc(64 * var(--su)); }
+.sobre__texto .corpo { max-width: 34em; }
+.sobre__areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.sobre__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: calc(10 * var(--su)); }
+.sobre__link { font-size: 15px; font-weight: 500; }
+
+@media (max-width: 899px) {
+  .sobre__miolo { grid-template-columns: 1fr; gap: 36px; }
+  .sobre__foto { aspect-ratio: 4 / 5; --pe: 40; }
+  .sobre__texto .titulo { font-size: 40px; }
+  .sobre__olho { font-size: 24px; }
+}
+.sobre__areas .etiqueta { height: 34px; padding: 0 14px; font-size: 14px; border-color: rgb(var(--tinta-rgb) / 0.22); color: var(--tinta); background: var(--superficie); }

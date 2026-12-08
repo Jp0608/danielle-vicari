@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+# o modelo original (Tona) e o guia dele são material licenciado: ficam fora do repositório público
+arquivos/
+CLAUDE.md
