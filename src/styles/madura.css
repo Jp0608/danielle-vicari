@@ -28,7 +28,7 @@
   border-radius: 50%;
   box-shadow: 0 0 0 calc(10 * var(--su)) rgb(var(--ouro-rgb) / 0.18), 0 40px 80px -30px rgb(0 0 0 / 0.6);
 }
-.madura__prato > img:first-of-type { object-fit: cover; transform: scale(1.12); }
+.madura__prato > img:first-of-type { object-fit: cover; transform: scale(1.04); }
 .madura__sobre { position: relative; z-index: 2; height: 100%; }
 .madura__num { color: var(--ouro-claro); }
 .madura__titulo { font-family: var(--marca); font-weight: 380; letter-spacing: -0.02em; color: var(--creme); }

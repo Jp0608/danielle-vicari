@@ -30,20 +30,24 @@ const FOTOS = {
   // fotos do Instagram da Danielle (@nutridaniellevicari), recortadas sem as legendas dos stories. Saem na largura
   // em que chegaram (até 640 px): para o site final, peça os arquivos originais em alta e troque aqui.
   danielle: { larguras: [640] },
-  consulta: { larguras: [640] },
   'prato-ovos': { larguras: [640] },
   'prato-frango': { larguras: [640] },
   'prato-maca': { larguras: [640] },
-  mesa: { larguras: [640] },
-  'area-clinica': { larguras: [640] },
-  'area-mulher': { larguras: [640] },
-  'area-intestino': { larguras: [640] },
-  'area-esporte': { larguras: [640] },
   'consultorio-1': { larguras: [640] },
   'consultorio-2': { larguras: [640] },
   'consultorio-3': { larguras: [640] },
   'consultorio-4': { larguras: [640] },
   'consultorio-5': { larguras: [640] },
+  // fotos geradas (sem a Danielle) para as áreas, o bento, o painel 40+ e as pílulas do manifesto
+  'area-clinica': { larguras: [720] },
+  'area-mulher': { larguras: [720] },
+  'area-intestino': { larguras: [720] },
+  'area-esporte': { larguras: [720] },
+  'mesa-consulta': { larguras: [820] },
+  cha: { larguras: [1100] },
+  'prato-40': { larguras: [960] },
+  agua: { larguras: [330] },
+  xicara: { larguras: [380] },
 };
 
 /** a névoa: a foto pequena, muito desfocada e um pouco mais saturada (as cores escorrem, como tinta molhada) */
