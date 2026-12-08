@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Danielle Vicari · Nutricionista em Jaú/SP</title>
+  <meta name="description" content="Nutricionista em Jaú/SP. Avaliação individualizada que considera aspectos clínicos, hormonais, metabólicos e comportamentais. Atendimento no Instituto Pertê.">
+  <meta name="theme-color" content="#262f1c">
+  <link rel="icon" href="./marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: o fundo já na cor certa e o hero no lugar, com a névoa da foto. A folha do site vem em <link>
+       (segura a pintura até chegar), nunca pelo JS. O que entra por marco só se esconde com o JS no ar (classe .js);
+       se ele não subir em 4 s, a trava cai e a página aparece inteira.
+       ?tema= musa (padrão), rosa, oliva, noite -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      d.classList.add('js');
+      var tema = q.get('tema');
+      if (tema && /^(rosa|oliva|noite)$/.test(tema)) d.dataset.tema = tema;
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__tonaViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>html{color:#1d2416;background:#f7f3ea}body{margin:0}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+  <!-- as duas fontes da primeira tela chegam junto com a folha, para a marca não piscar em outra letra -->
+  <link rel="preload" href="./assets/fraunces-latin-opsz-italic-lSdLDfvT.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/dm-sans-latin-opsz-normal-Bf69Tn_J.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-BoQBk2cd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-eH3Us6mV.css">
+</head>
+<body>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
+
+  <header class="topo" data-topo>
+  <div class="topo__barra">
+    <a class="topo__marca marca-letra" href="#inicio" aria-label="Danielle Vicari, nutricionista: início">Danielle Vicari</a>
+    <nav class="topo__menu so-desk" aria-label="Seções">
+      <a class="topo__link" href="#sobre"><span>Sobre</span></a>
+      <a class="topo__link" href="#atuacao"><span>Atuação</span></a>
+      <a class="topo__link" href="#consultorio"><span>Consultório</span></a>
+      <a class="topo__link" href="#duvidas"><span>Dúvidas</span></a>
+    </nav>
+    <a class="botao botao--p topo__cta" href="#agendar">
+      <span>Agendar <span class="so-desk">consulta</span></span>
+      <span class="botao__seta" aria-hidden="true">
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+    <button class="topo__abre so-cel" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir o menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu so-cel" id="menu" hidden>
+  <nav class="menu__lista" aria-label="Seções">
+    <a class="menu__link" href="#sobre">Sobre</a>
+    <a class="menu__link" href="#atuacao">Atuação</a>
+    <a class="menu__link" href="#consultorio">Consultório</a>
+    <a class="menu__link" href="#duvidas">Dúvidas</a>
+    <a class="menu__link marca-letra" href="#agendar">agendar</a>
+  </nav>
+</div>
+
+
+  <main>
+    <section class="hero" id="inicio" data-cena>
+  <div class="hero__painel">
+    <!-- A Musa: a Dovizia (a Fartura), com o cesto de frutas na cabeça, é o símbolo da casa, como a Justiça nos
+         sites de advocacia. Ela é um recorte com alfa (fonte/musa.mjs): a palavra gigante "nutri" passa por trás
+         dela, e os ramos de folha ficam uns atrás, outros na frente. -->
+    <div class="hero__luz" aria-hidden="true"></div>
+    <svg class="hero__folhas hero__folhas--fundo" viewBox="0 0 1440 900" aria-hidden="true" focusable="false">
+      <defs>
+        <g id="folha"><path d="M0 0 C 22 -15, 62 -17, 100 0 C 62 17, 22 15, 0 0 Z"/><path d="M4 0 H 92" stroke="var(--ouro)" stroke-opacity=".55" stroke-width="1.6" fill="none"/></g>
+        <linearGradient id="f-fundo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3f4a29"/><stop offset="1" stop-color="#5f6b3c"/></linearGradient>
+        <linearGradient id="f-frente" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d7a42"/><stop offset=".6" stop-color="#8f8f52"/><stop offset="1" stop-color="#c9a25a"/></linearGradient>
+      </defs>
+      <g class="hero__ramo hero__ramo--fundo">
+      <path d="M1470 860 Q1250 560 1350 150" fill="none" stroke="#55603a" stroke-width="10.5" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(1436.8 811.3) rotate(-77.5) scale(1.523)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1414.7 773.8) rotate(-155.8) scale(1.283)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1394.8 735.6) rotate(-82.9) scale(0.582)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1377.2 696.6) rotate(-158.6) scale(0.936)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1362.0 656.7) rotate(-76.9) scale(1.465)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1349.0 616.1) rotate(-143.5) scale(0.941)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1338.4 574.7) rotate(-58.5) scale(0.517)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1330.0 532.5) rotate(-129.7) scale(1.070)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1324.0 489.5) rotate(-54.3) scale(1.282)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1320.2 445.7) rotate(-133.7) scale(0.651)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1318.8 401.1) rotate(-59.6) scale(0.557)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1319.6 355.8) rotate(-132.8) scale(1.126)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1322.8 309.6) rotate(-49.3) scale(1.021)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1328.3 262.6) rotate(-116.1) scale(0.458)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1336.0 214.9) rotate(-33.7) scale(0.646)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1346.1 166.4) rotate(-108.6) scale(1.077)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(1350.0 150.0) rotate(-76.3) scale(0.900)" fill="url(#f-fundo)"/></g>
+      <g class="hero__ramo hero__ramo--fundo">
+      <path d="M600 940 Q730 720 660 450" fill="none" stroke="#55603a" stroke-width="8.4" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(619.5 904.5) rotate(-23.9) scale(0.932)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(640.3 859.2) rotate(-99.0) scale(0.450)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(657.1 812.9) rotate(-26.7) scale(0.856)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(669.9 765.6) rotate(-111.6) scale(1.133)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(678.7 717.3) rotate(-46.9) scale(0.621)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(683.5 668.0) rotate(-132.3) scale(0.424)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(684.3 617.7) rotate(-60.5) scale(0.875)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(681.1 566.4) rotate(-135.7) scale(0.875)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(673.9 514.1) rotate(-57.4) scale(0.397)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(662.7 460.8) rotate(-133.9) scale(0.447)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(660.0 450.0) rotate(-104.5) scale(0.720)" fill="url(#f-fundo)"/></g>
+      <g class="hero__ramo hero__ramo--fundo">
+      <path d="M800 360 Q700 300 700 210" fill="none" stroke="#55603a" stroke-width="7.0" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(784.6 350.2) rotate(-115.5) scale(0.403)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(759.3 330.8) rotate(-183.8) scale(0.820)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(738.4 310.1) rotate(-94.4) scale(0.910)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(722.1 288.0) rotate(-154.8) scale(0.433)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(710.2 264.5) rotate(-65.7) scale(0.387)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(702.9 239.7) rotate(-133.6) scale(0.732)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(700.0 213.6) rotate(-53.7) scale(0.605)" fill="url(#f-fundo)"/>
+      <use href="#folha" transform="translate(700.0 210.0) rotate(-90.0) scale(0.600)" fill="url(#f-fundo)"/></g>
+    </svg>
+    <div class="hero__nome marca-letra" aria-hidden="true">
+      <span class="hero__metade"><span class="hero__letras">nutri</span></span>
+    </div>
+    <img class="hero__foto" src="./img/musa.webp" srcset="img/musa-560.webp 560w, img/musa.webp 734w" sizes="(max-width: 899px) 86vw, 52vw" width="734" height="912" alt="Escultura renascentista da Fartura: uma mulher de túnica clara com um cesto de frutas na cabeça e uvas na mão, sob luz dourada" fetchpriority="high" decoding="async">
+    <div class="hero__nevoa" aria-hidden="true"></div>
+    <svg class="hero__folhas hero__folhas--frente" viewBox="0 0 1440 900" aria-hidden="true" focusable="false">
+      <g class="hero__ramo hero__ramo--frente">
+      <path d="M640 980 Q900 800 1150 880" fill="none" stroke="#8a7a45" stroke-width="9.5" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(681.5 952.9) rotate(13.7) scale(1.402)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(733.3 923.6) rotate(-58.0) scale(0.714)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(784.8 899.6) rotate(17.9) scale(0.584)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(836.2 880.7) rotate(-59.6) scale(1.176)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(887.3 867.1) rotate(18.0) scale(1.072)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(938.2 858.7) rotate(-51.0) scale(0.476)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(989.0 855.4) rotate(36.5) scale(0.643)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(1039.5 857.4) rotate(-27.4) scale(1.070)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(1089.9 864.5) rotate(57.0) scale(0.736)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(1140.0 876.9) rotate(-16.1) scale(0.355)" fill="url(#f-frente)"/>
+      <use href="#folha" transform="translate(1150.0 880.0) rotate(17.7) scale(0.810)" fill="url(#f-frente)"/></g>
+    </svg>
+
+    <div class="hero__texto">
+      <p class="hero__sobre" data-hero="sobe"><span class="hero__fio" aria-hidden="true"></span>Nutricionista · Jaú/SP</p>
+      <h1 class="hero__h1" data-hero="h1">Nutrição que olha para você <em class="marca-letra">por inteiro.</em></h1>
+      <p class="hero__p" data-hero="sobe">Uma avaliação individualizada, que considera aspectos clínicos, hormonais, metabólicos e comportamentais, para um cuidado que cabe na sua rotina.</p>
+      <div class="hero__acoes" data-hero="sobe">
+        <a class="botao botao--ouro" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta.">
+          <span>Agendar consulta</span>
+          <span class="botao__seta" aria-hidden="true">
+            <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <a class="fio-link hero__link" href="#sobre">Conheça a Danielle</a>
+      </div>
+      <p class="hero__prova pequeno" data-hero="sobe">Atendimento no Instituto Pertê, espaço de saúde integrada em Jaú.</p>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao sobre" id="sobre">
+  <div class="miolo sobre__miolo">
+    <!-- a fotografia real dela, logo abaixo da Musa: o retrato de borda a borda e o nome no vidro do pé -->
+    <article class="foto foto--pe sobre__foto" style="--foco: 50% 30%">
+      <img src="./img/danielle.webp" alt="Danielle Vicari, de blusa branca, sorrindo com a mão no queixo, sentada à mesa do consultório" width="480" height="640" loading="lazy" decoding="async">
+      <span class="nevoa" aria-hidden="true"><img src="./img/danielle-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+      <div class="foto__sobre cartao">
+        <span class="etiqueta">Nutricionista</span>
+        <div class="cartao__pe" data-vidro="16 110">
+          <h3 class="cartao__nome">Danielle Vicari</h3>
+          <p class="cartao__papel">Nutricionista · CRN-3 [preencher]</p>
+          <div class="cartao__linha">
+            <ul class="cartao__dados">
+              <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 14.2s4.6-4.1 4.6-7.6a4.6 4.6 0 1 0-9.2 0c0 3.5 4.6 7.6 4.6 7.6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="6.6" r="1.6" stroke="currentColor" stroke-width="1.4"/></svg>Jaú/SP</li>
+            </ul>
+            <a class="botao botao--p cartao__botao" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta." aria-label="Agendar consulta com Danielle Vicari"><span>Agendar</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="sobre__texto">
+      <p class="sobre__olho" data-entra>Prazer,</p>
+      <h2 class="titulo" data-palavras>Eu sou a <span class="marca-letra">Danielle.</span></h2>
+      <p class="corpo" data-entra>Sou nutricionista em Jaú e atendo no Instituto Pertê. Meu trabalho começa ouvindo você: a sua história, a sua rotina, os seus exames e o que você espera do acompanhamento.</p>
+      <p class="corpo" data-entra>A partir daí, a avaliação considera aspectos clínicos, hormonais, metabólicos e comportamentais, para construir estratégias que façam sentido no seu dia a dia. Sem dieta de revista e sem fórmula pronta.</p>
+      <ul class="sobre__areas" data-entra aria-label="Áreas de atuação">
+        <li class="etiqueta">Nutrição clínica</li>
+        <li class="etiqueta">Saúde da mulher</li>
+        <li class="etiqueta">Saúde intestinal</li>
+        <li class="etiqueta">Nutrição esportiva</li>
+      </ul>
+      <div class="sobre__acoes" data-entra>
+        <a class="botao" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta."><span>Agendar consulta</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="fio-link sobre__link" href="https://www.instagram.com/nutridaniellevicari/" target="_blank" rel="noopener">@nutridaniellevicari</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao manifesto" id="manifesto">
+  <div class="manifesto__fundo marca-letra" aria-hidden="true" data-desliza="-1"><span>nutrir</span></div>
+  <div class="miolo">
+    <p class="manifesto__frase" data-palavras>
+      Cada corpo tem uma história. A consulta começa
+      <span class="chip" data-chip><img src="./img/agua.webp" alt="" width="330" height="440" loading="lazy" decoding="async"></span>
+      ouvindo a sua, olha para a rotina
+      <span class="chip" data-chip><img src="./img/prato-maca.webp" alt="" width="389" height="221" loading="lazy" decoding="async"></span>
+      sem julgamento e constrói um cuidado
+      <span class="chip" data-chip><img src="./img/xicara.webp" alt="" width="380" height="300" loading="lazy" decoding="async"></span>
+      <span class="marca-letra manifesto__marca">do seu jeito.</span>
+    </p>
+    <ul class="manifesto__pe">
+      <li data-entra><strong>Avaliação individualizada</strong><span>Histórico, rotina, exames e objetivos, olhados com calma.</span></li>
+      <li data-entra><strong>Quatro olhares</strong><span>Aspectos clínicos, hormonais, metabólicos e comportamentais.</span></li>
+      <li data-entra><strong>Cuidado integrado</strong><span>Atendimento no Instituto Pertê, espaço de saúde multidisciplinar.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+    <section class="secao bento" id="cuidado">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Um plano que cabe na sua <span class="marca-letra">rotina.</span></h2>
+      <p class="corpo" data-entra>Comida de verdade, estratégias possíveis e acompanhamento. O que muda quando o cuidado é pensado para você, e não para todo mundo.</p>
+    </header>
+
+    <div class="bento__grade">
+      <!-- a consulta: a foto de borda a borda e o texto morando na névoa do pé -->
+      <article class="foto foto--pe bento__a" style="--foco: 50% 40%">
+        <img src="./img/mesa-consulta.webp" alt="Sala de atendimento com duas poltronas frente a frente, uma mesinha com duas xícaras e plantas junto à janela" width="820" height="1093" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/mesa-consulta-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre cartao">
+          <span class="etiqueta">Como começa</span>
+          <div class="cartao__pe" data-vidro="18 170">
+            <h3 class="cartao__nome">Consulta individual</h3>
+            <p class="cartao__desc">Conversa sobre histórico, rotina, exames e objetivos. Você sai com estratégias pensadas para o seu dia a dia.</p>
+            <div class="cartao__linha">
+              <ul class="cartao__dados">
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.6V8l2.2 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>[preencher] min</li>
+                <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 14.2s4.6-4.1 4.6-7.6a4.6 4.6 0 1 0-9.2 0c0 3.5 4.6 7.6 4.6 7.6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="8" cy="6.6" r="1.6" stroke="currentColor" stroke-width="1.4"/></svg>Presencial</li>
+              </ul>
+              <a class="botao botao--p cartao__botao" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta.">
+                <span>Agendar</span>
+                <span class="botao__seta" aria-hidden="true">
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__b" style="--foco: 50% 45%">
+        <img src="./img/prato-ovos.webp" alt="Prato com salada verde, abacate, ovos cozidos e sementes" width="492" height="330" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/prato-ovos-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">sabor</p>
+          <p class="palavra__txt" data-vidro="12 100">Comida de verdade, com prazer à mesa. Cuidar da saúde não precisa ter gosto de castigo.</p>
+        </div>
+      </article>
+
+      <!-- um fato da abordagem, no lugar de nota e depoimento (que só entram de verdade e com autorização) -->
+      <article class="bento__c nota" data-entra>
+        <p class="nota__num marca-letra">4</p>
+        <p class="nota__de">olhares em cada avaliação</p>
+        <p class="nota__frase">Clínico, hormonal, metabólico e comportamental: o plano parte de você inteira, não de um número.</p>
+        <p class="nota__quem">Instituto Pertê · Jaú/SP</p>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__d" style="--foco: 40% 50%">
+        <img src="./img/prato-frango.webp" alt="Prato com frango em cubos, salada de alface e tomate e arroz" width="310" height="346" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/prato-frango-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra palavra--p">
+          <p class="palavra__nome marca-letra">rotina</p>
+          <p class="palavra__txt" data-vidro="12 100">Estratégias que cabem no seu dia, com opções para fugir do óbvio.</p>
+        </div>
+      </article>
+
+      <article class="foto foto--pe foto--legenda bento__e" style="--foco: 50% 45%">
+        <img src="./img/cha.webp" alt="Duas pessoas conversando à mesa: uma segura uma xícara de chá, a outra gesticula ao lado de um caderno aberto" width="1100" height="733" loading="lazy" decoding="async">
+        <span class="nevoa" aria-hidden="true"><img src="./img/cha-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+        <div class="foto__sobre palavra">
+          <p class="palavra__nome marca-letra">escuta</p>
+          <p class="palavra__txt" data-vidro="12 100">Cada consulta começa pela sua história, sem julgamento.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao tratamentos" id="atuacao">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Por onde você quer <span class="marca-letra">começar?</span></h2>
+      <p class="corpo" data-entra>Quatro áreas de atuação. Escolha a sua e toque num tema para conversar com a Danielle pelo WhatsApp.</p>
+    </header>
+
+    <div class="trat">
+      <!-- as áreas como posts do Instagram dela, inclinados um para cada lado; o escolhido se endireita e sobe -->
+      <div class="trat__cards" role="tablist" aria-label="Áreas de atuação">
+        <button class="trat__card insta is-ativo" type="button" role="tab" id="aba-clinica" aria-selected="true" aria-controls="painel-clinica" tabindex="0" aria-label="Nutrição clínica, 4 temas" style="--gira: -3deg">
+          <span class="insta__topo" aria-hidden="true"><span class="insta__avatar">D</span><span class="insta__quem">nutridaniellevicari<small>Jaú/SP</small></span><span class="insta__mais">···</span></span>
+          <span class="foto insta__foto"><img src="./img/area-clinica.webp" sizes="(max-width: 899px) 44vw, 270px" alt="Mãos de uma nutricionista escrevendo com caneta dourada num caderno de planejamento, ao lado de um copo d’água e frutas vermelhas" width="720" height="900" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/area-clinica-nevoa.webp" alt="" loading="lazy" decoding="async"></span></span>
+          <span class="insta__acoes" aria-hidden="true"><span class="insta__curte"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></span><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.6z"/></svg><svg viewBox="0 0 24 24"><path d="M21.5 3.5 10.6 13.2M21.5 3.5l-6.7 17-4.2-7.3-7.1-4z"/></svg><span class="insta__salva"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.4-6 4.4z"/></svg></span></span>
+          <span class="insta__pe" aria-hidden="true"><span class="trat__area marca-letra">clínica</span><span class="trat__conta">4 temas</span></span>
+        </button>
+        <button class="trat__card insta" type="button" role="tab" id="aba-mulher" aria-selected="false" aria-controls="painel-mulher" tabindex="-1" aria-label="Saúde da mulher, 3 temas" style="--gira: 2.5deg">
+          <span class="insta__topo" aria-hidden="true"><span class="insta__avatar">D</span><span class="insta__quem">nutridaniellevicari<small>Jaú/SP</small></span><span class="insta__mais">···</span></span>
+          <span class="foto insta__foto"><img src="./img/area-mulher.webp" sizes="(max-width: 899px) 44vw, 270px" alt="Mulher de costas, de camisa de linho, segurando uma xícara diante de uma janela com luz da manhã" width="720" height="900" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/area-mulher-nevoa.webp" alt="" loading="lazy" decoding="async"></span></span>
+          <span class="insta__acoes" aria-hidden="true"><span class="insta__curte"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></span><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.6z"/></svg><svg viewBox="0 0 24 24"><path d="M21.5 3.5 10.6 13.2M21.5 3.5l-6.7 17-4.2-7.3-7.1-4z"/></svg><span class="insta__salva"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.4-6 4.4z"/></svg></span></span>
+          <span class="insta__pe" aria-hidden="true"><span class="trat__area marca-letra">mulher</span><span class="trat__conta">3 temas</span></span>
+        </button>
+        <button class="trat__card insta" type="button" role="tab" id="aba-intestino" aria-selected="false" aria-controls="painel-intestino" tabindex="-1" aria-label="Saúde intestinal, 3 temas" style="--gira: -2deg">
+          <span class="insta__topo" aria-hidden="true"><span class="insta__avatar">D</span><span class="insta__quem">nutridaniellevicari<small>Jaú/SP</small></span><span class="insta__mais">···</span></span>
+          <span class="foto insta__foto"><img src="./img/area-intestino.webp" sizes="(max-width: 899px) 44vw, 270px" alt="Mulher deitada, relaxada, com a mão repousando sobre a barriga" width="720" height="900" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/area-intestino-nevoa.webp" alt="" loading="lazy" decoding="async"></span></span>
+          <span class="insta__acoes" aria-hidden="true"><span class="insta__curte"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></span><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.6z"/></svg><svg viewBox="0 0 24 24"><path d="M21.5 3.5 10.6 13.2M21.5 3.5l-6.7 17-4.2-7.3-7.1-4z"/></svg><span class="insta__salva"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.4-6 4.4z"/></svg></span></span>
+          <span class="insta__pe" aria-hidden="true"><span class="trat__area marca-letra">intestino</span><span class="trat__conta">3 temas</span></span>
+        </button>
+        <button class="trat__card insta" type="button" role="tab" id="aba-esporte" aria-selected="false" aria-controls="painel-esporte" tabindex="-1" aria-label="Nutrição esportiva, 3 temas" style="--gira: 3deg">
+          <span class="insta__topo" aria-hidden="true"><span class="insta__avatar">D</span><span class="insta__quem">nutridaniellevicari<small>Jaú/SP</small></span><span class="insta__mais">···</span></span>
+          <span class="foto insta__foto"><img src="./img/area-esporte.webp" sizes="(max-width: 899px) 44vw, 270px" alt="Mãos amarrando um tênis de corrida num banco de madeira ao ar livre, com uma garrafa d’água ao lado" width="720" height="900" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/area-esporte-nevoa.webp" alt="" loading="lazy" decoding="async"></span></span>
+          <span class="insta__acoes" aria-hidden="true"><span class="insta__curte"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg></span><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.6z"/></svg><svg viewBox="0 0 24 24"><path d="M21.5 3.5 10.6 13.2M21.5 3.5l-6.7 17-4.2-7.3-7.1-4z"/></svg><span class="insta__salva"><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.4-6 4.4z"/></svg></span></span>
+          <span class="insta__pe" aria-hidden="true"><span class="trat__area marca-letra">esporte</span><span class="trat__conta">3 temas</span></span>
+        </button>
+      </div>
+      <div class="trat__dica" aria-hidden="true"><span class="trat__pontos"><i class="is-ativo"></i><i></i><i></i><i></i></span><span>arraste para o lado</span></div>
+      <div class="trat__lista" data-entra>
+        <div class="trat__paineis">
+        <div class="trat__painel is-ativo" role="tabpanel" id="painel-clinica" aria-labelledby="aba-clinica">
+          <p class="trat__titulo">Nutrição clínica</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Resistência à insulina.">
+            <span class="trat__nome">Resistência à insulina</span>
+            <span class="trat__meta">Glicemia e rotina alimentar</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Uso de canetas (GLP-1) com orientação nutricional.">
+            <span class="trat__nome">Uso de canetas (GLP-1) com orientação nutricional</span>
+            <span class="trat__meta">Alimentação durante o tratamento</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Vontade de doce.">
+            <span class="trat__nome">Vontade de doce</span>
+            <span class="trat__meta">Entender a causa, ajustar o dia</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Jejum: quando faz sentido.">
+            <span class="trat__nome">Jejum: quando faz sentido</span>
+            <span class="trat__meta">Avaliado caso a caso</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-mulher" aria-labelledby="aba-mulher" inert>
+          <p class="trat__titulo">Saúde da mulher</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Alimentação para a mulher 40+.">
+            <span class="trat__nome">Alimentação para a mulher 40+</span>
+            <span class="trat__meta">Energia, equilíbrio e longevidade</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Fases hormonais.">
+            <span class="trat__nome">Fases hormonais</span>
+            <span class="trat__meta">O cuidado acompanha cada fase</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Lipedema.">
+            <span class="trat__nome">Lipedema</span>
+            <span class="trat__meta">Alimentação e rotina</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-intestino" aria-labelledby="aba-intestino" inert>
+          <p class="trat__titulo">Saúde intestinal</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Intestino que dá sinais.">
+            <span class="trat__nome">Intestino que dá sinais</span>
+            <span class="trat__meta">Inchaço, desconforto, irregularidade</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: SIBO.">
+            <span class="trat__nome">SIBO</span>
+            <span class="trat__meta">Acompanhamento nutricional</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Rotina alimentar e intestino.">
+            <span class="trat__nome">Rotina alimentar e intestino</span>
+            <span class="trat__meta">Fibras, água e hábitos</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        <div class="trat__painel" role="tabpanel" id="painel-esporte" aria-labelledby="aba-esporte" inert>
+          <p class="trat__titulo">Nutrição esportiva</p>
+          <ul class="trat__itens">
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Massa magra e proteína.">
+            <span class="trat__nome">Massa magra e proteína</span>
+            <span class="trat__meta">Quanto, quando e de onde</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Alimentação para quem treina.">
+            <span class="trat__nome">Alimentação para quem treina</span>
+            <span class="trat__meta">Antes, durante e depois</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          <li><a class="trat__linha" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta sobre: Treino e rotina.">
+            <span class="trat__nome">Treino e rotina</span>
+            <span class="trat__meta">Refeições que acompanham o seu dia</span>
+            <span class="trat__ir" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a></li>
+          </ul>
+        </div>
+        </div>
+        <div class="trat__rodape">
+          <p class="pequeno">Os temas são exemplos do que chega ao consultório. O plano sai da consulta, depois de conhecer você.</p>
+          <a class="botao botao--p" href="#agendar" data-zap="Olá, Danielle! Quero agendar uma consulta."><span>Agendar consulta</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="madura" id="mulher-40" data-cena>
+  <!-- o painel verde da casa, com os ramos da Musa (a folha é a mesma do hero: <use href="#folha">) e um prato de
+       verdade, redondo, entrando pela névoa. O texto lê direto no verde: aqui não há vidro. -->
+  <div class="madura__painel">
+    <svg class="madura__folhas" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="m-folha" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#46522d"/><stop offset="1" stop-color="#6f7a45"/></linearGradient></defs>
+      <g class="madura__ramo">
+      <path d="M1200 760 Q1000 560 1060 300" fill="none" stroke="#6a7444" stroke-width="8.4" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(1169.7 727.6) rotate(-99.2) scale(0.566)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1142.1 693.7) rotate(-165.1) scale(0.631)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1118.0 659.0) rotate(-78.6) scale(1.169)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1097.4 623.5) rotate(-147.8) scale(0.916)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1080.2 587.1) rotate(-70.0) scale(0.418)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1066.6 550.0) rotate(-147.3) scale(0.723)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1056.4 512.1) rotate(-71.4) scale(1.056)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1049.7 473.3) rotate(-142.8) scale(0.633)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1046.5 433.8) rotate(-57.3) scale(0.373)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1046.7 393.5) rotate(-121.8) scale(0.773)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1050.5 352.3) rotate(-36.8) scale(0.858)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1057.7 310.4) rotate(-109.2) scale(0.412)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1060.0 300.0) rotate(-77.0) scale(0.720)" fill="url(#m-folha)"/>
+      </g>
+      <g class="madura__ramo">
+      <path d="M1440 420 Q1300 300 1180 120" fill="none" stroke="#6a7444" stroke-width="7.0" stroke-linecap="round"/>
+      <use href="#folha" transform="translate(1417.7 400.4) rotate(-102.2) scale(0.634)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1386.8 371.6) rotate(-181.2) scale(1.022)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1356.5 341.2) rotate(-103.5) scale(0.678)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1326.6 309.3) rotate(-172.8) scale(0.343)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1297.2 275.9) rotate(-88.6) scale(0.677)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1268.4 241.0) rotate(-158.9) scale(0.835)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1240.0 204.6) rotate(-82.6) scale(0.430)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1212.2 166.6) rotate(-162.6) scale(0.324)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1184.8 127.2) rotate(-91.3) scale(0.650)" fill="url(#m-folha)"/>
+      <use href="#folha" transform="translate(1180.0 120.0) rotate(-123.7) scale(0.600)" fill="url(#m-folha)"/>
+      </g>
+    </svg>
+    <div class="foto madura__prato" style="--foco: 50% 55%">
+      <img src="./img/prato-40.webp" alt="Mãos segurando uma tigela de salada com frango, quinoa, abacate, tomate e cenoura" width="960" height="960" loading="lazy" decoding="async">
+      <span class="nevoa" aria-hidden="true"><img src="./img/prato-40-nevoa.webp" alt="" loading="lazy" decoding="async"></span>
+    </div>
+    <div class="madura__sobre">
+      <p class="madura__num marca-letra" aria-hidden="true" data-entra>40<span>+</span></p>
+      <div class="madura__txt">
+        <h2 class="madura__titulo" data-palavras>O corpo muda de fase. A alimentação acompanha.</h2>
+        <p class="madura__p" data-entra>Depois dos 40, energia, sono e composição corporal pedem outro olhar. A consulta considera as mudanças hormonais dessa fase, com nutrientes que fazem diferença no equilíbrio e na longevidade.</p>
+        <a class="botao botao--ouro" href="#agendar" data-zap="Olá, Danielle! Quero saber mais sobre a nutrição para a mulher 40+." data-entra><span>Nutrição para a mulher 40+</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao clinica" id="consultorio">
+  <div class="miolo">
+    <header class="cab">
+      <h2 class="titulo" data-palavras>Um espaço para <span class="marca-letra">conversar.</span></h2>
+      <p class="corpo" data-entra>O atendimento acontece no Instituto Pertê, em Jaú: um espaço de saúde integrada, com outros profissionais por perto quando o seu cuidado pede.</p>
+    </header>
+  </div>
+  <div class="clinica__janela" data-trilho>
+    <div class="clinica__trilho">
+        <figure class="clinica__item clinica__item--l">
+          <div class="foto"><img src="./img/consultorio-1.webp" sizes="(max-width: 899px) 78vw, 620px" alt="Danielle Vicari de blazer vinho no consultório, com a mesa e as poltronas ao fundo" width="640" height="425" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/consultorio-1-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Sala de atendimento</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/consultorio-2.webp" sizes="(max-width: 899px) 78vw, 360px" alt="Danielle Vicari em pé, ao lado de um aparador de madeira com velas e plantas" width="297" height="506" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/consultorio-2-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>O Instituto Pertê</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/consultorio-3.webp" sizes="(max-width: 899px) 78vw, 360px" alt="Danielle Vicari sentada à mesa oval do consultório, com o computador ao lado" width="297" height="339" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/consultorio-3-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Hora marcada, sem pressa</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/consultorio-4.webp" sizes="(max-width: 899px) 78vw, 360px" alt="Mesa do consultório com flores secas e persianas, e Danielle sentada atrás dela" width="324" height="442" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/consultorio-4-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Conversa olho no olho</figcaption>
+        </figure>
+        <figure class="clinica__item clinica__item--p">
+          <div class="foto"><img src="./img/consultorio-5.webp" sizes="(max-width: 899px) 78vw, 360px" alt="Danielle Vicari sentada de pernas cruzadas numa poltrona clara" width="360" height="589" loading="lazy" decoding="async"><span class="nevoa" aria-hidden="true"><img src="./img/consultorio-5-nevoa.webp" alt="" loading="lazy" decoding="async"></span></div>
+          <figcaption>Um lugar para desacelerar</figcaption>
+        </figure>
+    </div>
+  </div>
+</section>
+
+
+    <section class="secao duvidas" id="duvidas">
+  <div class="miolo duvidas__miolo">
+    <header class="duvidas__cab">
+      <h2 class="titulo" data-palavras>Antes de <span class="marca-letra">marcar.</span></h2>
+      <p class="corpo" data-entra>As perguntas que mais aparecem antes da primeira consulta. Se a sua não estiver aqui, é só perguntar.</p>
+      <a class="fio-link duvidas__link" href="#agendar" data-zap="Olá, Danielle! Tenho uma dúvida." data-entra>Perguntar pelo WhatsApp</a>
+    </header>
+    <div class="duvidas__lista">
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-0" id="perg-0"><span>Como faço para agendar?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-0" role="region" aria-labelledby="perg-0"><div><p>Pelo WhatsApp: toque em qualquer botão de agendar deste site e a conversa já abre com a mensagem pronta. A gente combina o melhor horário com você.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-1" id="perg-1"><span>Onde é o atendimento?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-1" role="region" aria-labelledby="perg-1"><div><p>No Instituto Pertê, na Av. Isaltino do Amaral Carvalho, 45, Vila Assis, em Jaú/SP. É um espaço de saúde integrada, com outros profissionais no mesmo lugar.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-2" id="perg-2"><span>O que levar na primeira consulta?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-2" role="region" aria-labelledby="perg-2"><div><p>Se tiver, leve exames de sangue recentes e a lista dos remédios e suplementos que usa. Se não tiver nada disso, tudo bem: a consulta começa pela conversa.</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-3" id="perg-3"><span>Quanto tempo dura a consulta? E o retorno?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-3" role="region" aria-labelledby="perg-3"><div><p>[preencher: duração da primeira consulta, se o retorno está incluído e em quanto tempo ele acontece.]</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-4" id="perg-4"><span>Atende online?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-4" role="region" aria-labelledby="perg-4"><div><p>[preencher: se há atendimento online e como ele funciona.]</p></div></div>
+      </div>
+      <div class="duvida" data-entra>
+        <h3><button class="duvida__p" type="button" aria-expanded="false" aria-controls="resp-5" id="perg-5"><span>Aceita convênio? Quais as formas de pagamento?</span><span class="mais" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M7 1.5v11M1.5 7h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></button></h3>
+        <div class="duvida__r" id="resp-5" role="region" aria-labelledby="perg-5"><div><p>[preencher: convênios aceitos, ou reembolso, e as formas de pagamento.]</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="agendar" id="agendar" data-fecho data-cena>
+  <!-- a Musa volta no fim: a cabeça e o cesto entre as duas metades do nome, o corpo no bloco verde -->
+  <div class="agendar__alto" aria-hidden="true">
+    <div class="agendar__nome marca-letra">
+      <span class="agendar__metade agendar__metade--a" data-desliza="1" data-modo="chega"><span>Dan</span></span>
+      <span class="agendar__metade agendar__metade--b" data-desliza="-1" data-modo="chega"><span>ielle</span></span>
+    </div>
+  </div>
+  <div class="agendar__bloco">
+    <img class="agendar__mulher" src="./img/musa.webp" srcset="img/musa-560.webp 560w, img/musa.webp 734w" sizes="(max-width: 899px) 80vw, 46vw" alt="A Musa, escultura renascentista da Fartura, com o cesto de frutas na cabeça" width="734" height="912" loading="lazy" decoding="async">
+    <div class="agendar__cartao">
+      <div class="agendar__chamada">
+        <h2 class="agendar__titulo" data-palavras>Comece pela <span class="marca-letra">consulta.</span></h2>
+        <p class="corpo" data-entra>Mande uma mensagem pelo WhatsApp, conte um pouco sobre você e o que procura. A gente encontra o melhor horário.</p>
+        <div class="agendar__acoes" data-entra>
+          <a class="botao" href="https://wa.me/5500000000000" data-zap="Olá, Danielle! Quero agendar uma consulta."><span>Agendar pelo WhatsApp</span><span class="botao__seta" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M4.5 3H11v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          <span class="pequeno">Atendimento presencial em Jaú/SP.</span>
+        </div>
+      </div>
+      <dl class="agendar__dados">
+        <div data-entra><dt>Endereço</dt><dd>Instituto Pertê<br>Av. Isaltino do Amaral Carvalho, 45<br>Vila Assis, Jaú/SP, 17210-181</dd></div>
+        <div data-entra><dt>Horários</dt><dd>Segunda a sexta, das 7h às 19h<br>Sábado, das 8h às 12h</dd></div>
+        <div data-entra><dt>Contato</dt><dd><a class="fio-link" href="https://wa.me/5500000000000" data-zap="Olá, Danielle!">WhatsApp [preencher]</a><br><a class="fio-link" href="https://www.instagram.com/nutridaniellevicari/" target="_blank" rel="noopener">@nutridaniellevicari</a></dd></div>
+      </dl>
+    </div>
+
+    <footer class="rodape">
+      <a class="rodape__marca marca-letra" href="#inicio" aria-label="Danielle Vicari, voltar ao início">Danielle Vicari</a>
+      <nav class="rodape__menu" aria-label="Rodapé">
+        <a class="fio-link" href="#sobre">Sobre</a>
+        <a class="fio-link" href="#atuacao">Atuação</a>
+        <a class="fio-link" href="#consultorio">Consultório</a>
+        <a class="fio-link" href="#duvidas">Dúvidas</a>
+        <a class="fio-link" href="https://www.instagram.com/nutridaniellevicari/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="rodape__legal pequeno">© 2026 Danielle Vicari, nutricionista. CRN-3 [preencher]. Atendimento no Instituto Pertê, Jaú/SP. Escultura: “Dovizia”, Cleveland Museum of Art (CC0).</p>
+    </footer>
+  </div>
+</section>
+
+  </main>
+
+</body>
+</html>
