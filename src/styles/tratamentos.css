@@ -121,7 +121,40 @@
   .insta__acoes svg { width: 17px; height: 17px; }
   .trat__area { font-size: 21px; }
   .trat__conta { font-size: 11.5px; }
-  .insta.is-ativo { transform: translate3d(0, -8px, 0) rotate(0deg) scale(1.02); }
   .trat__itens { grid-template-columns: 1fr; }
   .trat__itens li + li { border-top: 1px solid rgb(var(--tinta-rgb) / 0.08); }
+}
+.trat__dica { display: none; }
+/* Celular: a pilha. Os posts um por cima do outro, cada um torto para um lado; o de cima se arrasta para o lado
+   (motion/tratamentos.js). A faixa da pilha corta o que passa da tela, para a carta que sai nunca abrir rolagem de lado. */
+@media (max-width: 899px) {
+  .trat__cards { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; gap: 0; margin: 0 calc(var(--ms) * -1); padding: 26px 0 14px; overflow: clip visible; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+  .trat__cards .insta[data-pos] {
+    grid-area: 1 / 1;
+    width: min(272px, 70vw);
+    z-index: calc(10 - var(--p));
+    transform: translate3d(calc(var(--px) + var(--dx, 0) * 1px), calc(var(--py) + var(--dy, 0) * 1px), 0) rotate(calc(var(--pg) + var(--dx, 0) * 0.06deg)) scale(calc(1 - var(--p) * 0.035));
+    transition: transform 0.6s var(--out), opacity 0.3s var(--out), box-shadow 0.6s var(--out);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .trat__cards .insta[data-pos="0"] { --p: 0; --px: 0px; --py: 0px; --pg: -2deg; }
+  .trat__cards .insta[data-pos="1"] { --p: 1; --px: 26px; --py: 8px; --pg: 6deg; }
+  .trat__cards .insta[data-pos="2"] { --p: 2; --px: -24px; --py: 12px; --pg: -8deg; }
+  .trat__cards .insta[data-pos="3"] { --p: 3; --px: 34px; --py: 18px; --pg: 11deg; }
+  .trat__cards .insta:not([data-pos="0"]) { box-shadow: 0 10px 26px -18px rgb(30 36 20 / 0.5); }
+  .trat__cards .insta:not([data-pos="0"]) .insta__foto > img:first-of-type { filter: brightness(0.96) saturate(0.9); }
+  .trat__cards .insta.is-arrastando { transition: none; cursor: grabbing; }
+  .trat__cards .insta.is-saindo { opacity: 0; transition: transform 0.3s var(--out), opacity 0.26s var(--out); }
+  .trat__cards .insta { gap: 9px; padding: 9px 9px 12px; border-radius: 18px; }
+  .trat__cards .insta__avatar { width: 28px; height: 28px; font-size: 16px; }
+  .trat__cards .insta__quem { font-size: 12px; }
+  .trat__cards .insta__quem small { font-size: 10.5px; }
+  .trat__cards .insta__mais { display: block; }
+  .trat__cards .insta__acoes svg { width: 19px; height: 19px; }
+  .trat__area { font-size: 26px; }
+  .trat__conta { font-size: 12.5px; }
+  .trat__dica { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: -4px; font-size: 13px; color: rgb(var(--tinta-rgb) / 0.55); }
+  .trat__pontos { display: flex; gap: 6px; }
+  .trat__pontos i { width: 6px; height: 6px; border-radius: 3px; background: rgb(var(--tinta-rgb) / 0.2); transition: width 0.4s var(--out), background-color 0.4s var(--out); }
+  .trat__pontos i.is-ativo { width: 18px; background: var(--pele-4); }
 }
